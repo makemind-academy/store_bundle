@@ -1,0 +1,72 @@
+{
+  "type": "application",
+  "title": "Unmanned Store",
+  "version": "1.0.0",
+  "initialRoute": "/",
+  "routes": {
+    "/": "ui://pages/main",
+    "/restock": "ui://pages/restock"
+  },
+  "theme": {
+    "mode": "light",
+    "color": {
+      "primary": "#2f6fb5",
+      "onPrimary": "#ffffff",
+      "primaryContainer": "#dcebfa",
+      "onPrimaryContainer": "#0d2b4a",
+      "surface": "#ffffff",
+      "onSurface": "#111c26",
+      "surfaceContainerHighest": "#f2f5f8",
+      "onSurfaceVariant": "#7d8b98",
+      "outline": "#e2e8ee",
+      "outlineVariant": "#eef2f6",
+      "error": "#b3261e",
+      "onError": "#ffffff",
+      "warning": "#a4620a",
+      "onWarning": "#ffffff",
+      "inverseSurface": "#0f1519",
+      "inverseOnSurface": "#eef2f6"
+    },
+    "spacing": {
+      "xxs": 2,
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "2xl": 48
+    },
+    "shape": {
+      "none": 0,
+      "extraSmall": 4,
+      "small": 8,
+      "medium": 12,
+      "large": 16,
+      "extraLarge": 28,
+      "full": 999
+    },
+    "fonts": {
+      "JetBrainsMono": {
+        "source": "asset",
+        "family": "JetBrainsMono"
+      }
+    }
+  },
+  "state": {
+    "initial": {
+      "storeName": "",
+      "salesToday": 0,
+      "salesLabel": "0",
+      "lowCount": 0,
+      "items": [],
+      "low": [],
+      "notice": "",
+      "visitRule": ""
+    }
+  },
+  "onInit": {
+    "type": "tool",
+    "tool": "store.today",
+    "params": {}
+  }
+}
