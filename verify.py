@@ -18,7 +18,7 @@ BUNDLE = os.path.join(HERE, "unmanned_store.mbd")
 CAP = os.path.join(HERE, "captures")
 
 ap = AppPlayer()
-ap.register_server(SERVER_ID, "Unmanned Store", cwd=os.path.join(HERE, "store_server"))
+ap.register_server(SERVER_ID, "Unmanned Store", server_dir=os.path.join(HERE, "store_server"))
 ap.restart()
 ap.open_server(SERVER_ID)
 ap.wait_text("LOW")  # store.today ran on init and its result merged into state
